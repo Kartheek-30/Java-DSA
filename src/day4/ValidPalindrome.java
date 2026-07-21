@@ -3,7 +3,6 @@ package day4;
 public class ValidPalindrome {
 
 	public static void main(String[] args) {
-		int len = args.length;
 
 		String s = "madam";
 		System.out.println(isPalindrome(s));
